@@ -14,4 +14,8 @@ console.log(response);
 //Je veux faire une activité demain à Paris. Regarde la météo et choisis une activité adaptée.
 //Organise-moi une soirée romantique à Paris pour deux avec maximum 80 €.
 
+
+//sudo usermod -aG docker $USER
+//newgrp docker
+//docker ps
 //docker-compose up --build
