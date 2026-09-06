@@ -81,33 +81,27 @@ export default function Home() {
   }
 
   return (
-    <main className="min-h-screen bg-slate-950 text-white">
-      <div className="mx-auto flex min-h-screen max-w-4xl flex-col px-4 py-8">
-        <header className="mb-8">
-          <h1 className="text-3xl font-bold">
-            ✈️ AI Travel Agent
-          </h1>
+    <main className="h-screen overflow-hidden bg-slate-950 text-white">
+      <div className="mx-auto flex h-full max-w-4xl flex-col px-4 py-8">
+        <header className="mb-8 shrink-0">
+          <h1 className="text-3xl font-bold">✈️ AI Travel Agent</h1>
 
           <p className="mt-2 text-slate-400">
             Ton assistant intelligent pour organiser tes voyages et sorties.
           </p>
         </header>
 
-        <section className="flex-1 space-y-4 overflow-y-auto rounded-2xl border border-slate-800 bg-slate-900 p-4">
+        <section className="min-h-0 flex-1 space-y-4 overflow-y-auto rounded-2xl border border-slate-800 bg-slate-900 p-4">
           {messages.map((message, index) => (
             <div
               key={index}
               className={`flex ${
-                message.role === "user"
-                  ? "justify-end"
-                  : "justify-start"
+                message.role === "user" ? "justify-end" : "justify-start"
               }`}
             >
               <div
                 className={`max-w-[80%] whitespace-pre-wrap rounded-2xl px-4 py-3 ${
-                  message.role === "user"
-                    ? "bg-blue-600"
-                    : "bg-slate-800"
+                  message.role === "user" ? "bg-blue-600" : "bg-slate-800"
                 }`}
               >
                 {message.content}
@@ -124,10 +118,7 @@ export default function Home() {
           )}
         </section>
 
-        <form
-          onSubmit={sendMessage}
-          className="mt-4 flex gap-3"
-        >
+        <form onSubmit={sendMessage} className="mt-4 flex shrink-0 gap-3">
           <input
             value={input}
             onChange={(event) => setInput(event.target.value)}

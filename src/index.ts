@@ -13,3 +13,5 @@ console.log(response);
 //Quels restaurants italiens peux-tu trouver à Lyon ?
 //Je veux faire une activité demain à Paris. Regarde la météo et choisis une activité adaptée.
 //Organise-moi une soirée romantique à Paris pour deux avec maximum 80 €.
+
+//docker-compose up --build
